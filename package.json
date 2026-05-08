@@ -1,0 +1,54 @@
+{
+  "name": "pseo-quality-gate",
+  "version": "0.1.0",
+  "description": "Premium-content quality gate for programmatic SEO at scale. 13 hard gates that distinguish premium pSEO content from AI-slop templates.",
+  "type": "module",
+  "bin": {
+    "pseo-quality-gate": "./bin/quality-gate.mjs"
+  },
+  "main": "./lib/gates.mjs",
+  "exports": {
+    ".": "./lib/gates.mjs",
+    "./gates": "./lib/gates.mjs",
+    "./marketing-blocklist": "./lib/marketing-blocklist.mjs",
+    "./word-count": "./lib/word-count.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/",
+    "validate:examples": "node bin/quality-gate.mjs examples/pass.json && node bin/quality-gate.mjs examples/fail.json; exit 0"
+  },
+  "keywords": [
+    "seo",
+    "pseo",
+    "programmatic-seo",
+    "content-validation",
+    "quality-gate",
+    "schema-validation",
+    "premium-content",
+    "ai-slop-detection",
+    "marketing-language-blocklist",
+    "json-content-validator"
+  ],
+  "author": "Piyush Bhattad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/piyushbhattadforapps/pseo-quality-gate.git"
+  },
+  "homepage": "https://github.com/piyushbhattadforapps/pseo-quality-gate#readme",
+  "bugs": {
+    "url": "https://github.com/piyushbhattadforapps/pseo-quality-gate/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
