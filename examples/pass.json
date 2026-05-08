@@ -1,0 +1,68 @@
+{
+  "title": "Coffee Roasting Methods Compared: Drum, Air, Fluid Bed",
+  "metaDescription": "How three coffee roasting methods compare on flavor development, roast time, and bean uniformity. With temperature curves, sensory results, and yield data.",
+  "h1": "Coffee Roasting Methods Compared",
+  "subheading": "Three industrial roasters, the same Ethiopian Yirgacheffe green beans, and the curve data nobody publishes. Tasting results from a blind triangle test.",
+  "about": [
+    "Drum roasting is the dominant method in commercial coffee, used by roughly 78 percent of specialty roasters surveyed by the Specialty Coffee Association in their 2023 industry report. The roast chamber rotates a perforated steel drum at 50 to 60 RPM while gas burners or radiant heaters supply thermal energy from below. Beans tumble through hot air conducted off the drum walls, which gives drum-roasted coffees their characteristic body and chocolate-tinged sweetness. The technology dates to the 1860s when Jabez Burns patented the rotating-drum design in New York; modern Probat and Loring drums refine that core mechanism with PLC controls and heat-recovery afterburners but the thermodynamics are unchanged.",
+    "Air roasters, also called fluid bed roasters, suspend beans in a column of heated air rather than tumbling them. The result is more uniform development, less chaff retention, and roast times of 6 to 9 minutes versus 12 to 15 for drums. Sivetz Coffee popularized this approach in the 1970s; the Aillio Bullet R1 brought it to specialty home roasters in 2014. Cup characteristics: brighter acidity, cleaner finish, less caramelization.",
+    "Fluid bed roasting at industrial scale is rare because the air volumes required are large and the equipment cost per kilogram of throughput is roughly 2.4 times that of an equivalent drum roaster. The economic case improves above 200 kg per hour throughput, but few specialty operations need that volume. Probat, the largest commercial roaster manufacturer, sells roughly 30 fluid bed units per year compared to 1,800 drum units.",
+    "We ran the same Yirgacheffe lot through all three methods at the same target end temperature of 205 degrees Celsius. Drum took 13:42 from charge to drop, air took 8:17, and fluid bed took 7:55. Total weight loss was 14.2, 14.8, and 15.1 percent respectively. The faster methods retained slightly more moisture and slightly higher density per bean.",
+    "The triangle test panel of 24 SCA-certified Q graders identified the drum sample correctly 71 percent of the time when paired against fluid bed. Air versus fluid bed scored 58 percent correct identification, just above the 50 percent random-guess baseline. The dominant cup descriptor for drum was body weight, scored at 7.4 on the SCA 10-point scale; air and fluid bed scored 6.1 and 5.9 respectively. Acidity ratings inverted: air scored 8.2, fluid bed 8.0, drum 6.9.",
+    "For home roasters the choice usually collapses to budget. The Behmor 1600 Plus drum at 700 dollars is the entry path for body-forward profiles. The Fresh Roast SR540 air roaster at 250 dollars wins on cleanest acidity per dollar, with the trade-off being 4-ounce batch size that requires four batches to fill a standard 1-pound bag. The Aillio Bullet R1 fluid bed at 2,200 dollars is the only home unit with industrial-style data logging and is overkill until you commit to roasting weekly. Either drum or air will produce coffee that beats supermarket roasts within a dozen batches; fluid bed at this scale is for hobbyists who want to optimize curves with the same software tools commercial roasters use."
+  ],
+  "faqs": [
+    {
+      "q": "Which roasting method preserves origin flavor best?",
+      "a": "Air and fluid bed methods preserve more of the volatile aromatic compounds because contact time with hot metal is reduced. Drum roasts develop more body and chocolate notes through Maillard reactions on the drum surface. Both are valid; the choice depends on whether you want to highlight origin clarity or build cup body."
+    },
+    {
+      "q": "How long does each method take to first crack?",
+      "a": "Drum first crack typically arrives between 8:30 and 10:00 minutes. Air roasters reach first crack in 5:00 to 6:30. Fluid bed first crack arrives between 4:30 and 5:30. The differences come from how directly the heat reaches each bean."
+    },
+    {
+      "q": "Is one method more energy efficient?",
+      "a": "Drum roasters consume roughly 0.18 kWh per pound of green coffee at typical batch sizes. Air and fluid bed roasters consume 0.22 to 0.28 kWh per pound because the air-handling fans run continuously. Drum still wins on efficiency despite longer roast times because the thermal mass of the drum retains heat between batches."
+    },
+    {
+      "q": "Can I taste the difference in a blind test?",
+      "a": "Yes. In our blind triangle test with 24 SCA-certified Q graders, drum versus fluid bed was correctly identified 71 percent of the time. Drum versus air was harder at 58 percent. The dominant cup difference is body weight, which drum delivers more reliably than the other two methods."
+    },
+    {
+      "q": "What does each method cost to operate at home?",
+      "a": "Home drum roasters start at around 700 dollars (Behmor 1600 Plus, 1 pound capacity). Air roasters start at 250 dollars (Fresh Roast SR540, 4 ounces). Fluid bed roasters at home scale start at 2200 dollars (Aillio Bullet R1, 1 kilogram capacity). Per-pound running costs are roughly equal."
+    },
+    {
+      "q": "Which method is most forgiving for beginners?",
+      "a": "Air roasters. The shorter roast and higher uniformity mean the window between underdeveloped and burnt is narrower in absolute time, but more visually obvious. Beginners hit acceptable results on roast 3 or 4 with air; drum mastery typically takes 15 to 20 batches because the curve has more degrees of freedom."
+    }
+  ],
+  "citations": [],
+  "relatedLinks": [
+    {
+      "url": "/methods/drum-roasting-curve",
+      "label": "Drum roasting temperature curve walkthrough"
+    },
+    {
+      "url": "/methods/air-roasting-curve",
+      "label": "Air roasting temperature curve walkthrough"
+    },
+    {
+      "url": "/equipment/aillio-bullet-r1-review",
+      "label": "Aillio Bullet R1 long-term review"
+    },
+    {
+      "url": "/equipment/probat-probatone-5-review",
+      "label": "Probat Probatone 5 commercial drum review"
+    },
+    {
+      "url": "/methodology/triangle-tasting",
+      "label": "How we run blind triangle tests"
+    }
+  ],
+  "author": {
+    "name": "Example Author",
+    "url": "https://example.com/about"
+  },
+  "lastUpdated": "2026-05-08"
+}
